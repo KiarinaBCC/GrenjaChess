@@ -1,0 +1,29 @@
+{
+  "name": "online-chess-game",
+  "version": "1.0.0",
+  "description": "An online chess game without a central server, utilizing peer-to-peer communication.",
+  "main": "src/main.ts",
+  "scripts": {
+    "start": "tsc && serve public",
+    "build": "tsc",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "typescript": "^4.4.4",
+    "serve": "^13.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.2",
+    "@types/react-dom": "^17.0.2"
+  },
+  "keywords": [
+    "chess",
+    "online",
+    "game",
+    "p2p"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
